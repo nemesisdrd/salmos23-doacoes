@@ -17,6 +17,7 @@ const cestaBase = [
   { item: "Sal", quantidade: 1, unidade: "kg" },
   { item: "Café", quantidade: 1, unidade: "pct" },
   { item: "Farinha", quantidade: 1, unidade: "kg" },
+  { item: "Bolachas", quantidade: 1, unidade: "kg" },
 ];
 
 const sqlSetup = `
